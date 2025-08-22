@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Panadol - Gallery</title>
+    <style>
+        /* General Styles */
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background-color: #f9f9f9;
+        }
+
+        /* Navbar */
+        .navbar {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            background-color: #007bff;
+            padding: 15px 30px;
+            color: white;
+        }
+
+        .navbar a {
+            color: white;
+            text-decoration: none;
+            margin-left: 20px;
+            font-weight: bold;
+        }
+
+        .navbar a:hover {
+            text-decoration: underline;
+        }
+
+        /* Gallery Section */
+        .gallery-container {
+            padding: 60px 20px;
+            text-align: center;
+        }
+
+        .gallery-container h1 {
+            color: #007bff;
+            margin-bottom: 40px;
+        }
+
+        .gallery-grid {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 20px;
+            justify-content: center;
+        }
+
+        .gallery-item {
+            flex: 1 1 250px;
+            max-width: 300px;
+            border: 2px solid #ddd;
+            border-radius: 10px;
+            overflow: hidden;
+            transition: transform 0.3s, box-shadow 0.3s;
+            background-color: white;
+        }
+
+        .gallery-item img {
+            width: 100%;
+            height: auto;
+            display: block;
+        }
+
+        .gallery-item:hover {
+            transform: scale(1.05);
+            box-shadow: 0 10px 20px rgba(0,0,0,0.2);
+        }
+
+        /* Footer */
+        .footer {
+            text-align: center;
+            padding: 20px;
+            background-color: #007bff;
+            color: white;
+        }
+    </style>
+</head>
+<body>
+    <!-- Navbar -->
+    <div class="navbar">
+        <div class="logo">Panadol</div>
+        <div class="nav-links">
+            <a href="index.html">Home</a>
+            <a href="about.html">About</a>
+            <a href="gallery.html">Gallery</a>
+            <a href="block.html">Block</a>
+        </div>
+    </div>
+
+    <!-- Gallery Section -->
+    <div class="gallery-container">
+        <h1>Panadol Gallery</h1>
+        <div class="gallery-grid">
+            <div class="gallery-item">
+                <img src="./img/5099627630375___XL.jpg" alt="Panadol Image 1">
+            </div>
+            <div class="gallery-item">
+                <img src="./img/farmaku_panadol-extra-strip-10-tablet-01.jpg" alt="Panadol Image 2">
+            </div>
+            <div class="gallery-item">
+                <img src="./img/packet-of-panadol-extra-advance-tablets-on-a-white-background-FXCX3J.jpg" alt="Panadol Image 3">
+            </div>
+            <div class="gallery-item">
+                <img src="./img/panadol-2M69NMH.jpg" alt="Panadol Image 4">
+            </div>
+            <div class="gallery-item">
+                <img src="./img/Panadol-Tablets.jpg" alt="Panadol Image 5">
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <div class="footer">
+        &copy; 2025 Panadol. All Rights Reserved.
+    </div>
+</body>
+</html>
